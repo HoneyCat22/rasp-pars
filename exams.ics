@@ -2,12 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Тип: Диф. зачет\nАудитория: 9 корпус - 3.12 
-DTEND:20261124T070000Z
-LOCATION:9 корпус - 3.12 
-DTSTART:20261124T053000Z
-SUMMARY:Менеджмент
-UID:63405902-7f1b-434e-8bc8-f1a3f05a6e0e@6340.org
+DESCRIPTION:Тип: Диф. зачет\nАудитория: 6 корпус - 357 
+DTEND:20261118T141000Z
+LOCATION:6 корпус - 357 
+DTSTART:20261118T124000Z
+SUMMARY:Базы данных
+UID:aff38971-0fc3-49fa-b670-ed72671fda14@aff3.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Диф. зачет (пересдача)\nАудитория: 6 корпус - 132 
@@ -15,15 +15,7 @@ DTEND:20261127T102000Z
 LOCATION:6 корпус - 132 
 DTSTART:20261127T085000Z
 SUMMARY:Иностранный язык
-UID:e423e312-63a1-4b65-9588-a35ac0f31592@e423.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Диф. зачет\nАудитория: 9 корпус - 3.05 
-DTEND:20261229T102000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20261229T085000Z
-SUMMARY:Финансы
-UID:3341ada1-6e61-49d2-a0bd-c66212a91fcf@3341.org
+UID:dc95575a-f689-4945-9fd0-650ec1c6bcfd@dc95.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Зачет\nАудитория: 6 корпус - 357 
@@ -31,23 +23,7 @@ DTEND:20261219T102000Z
 LOCATION:6 корпус - 357 
 DTSTART:20261219T085000Z
 SUMMARY:Экономика зарубежных стран
-UID:1c2c9be0-6fa2-4d3f-a8fa-a87c4d9a96f0@1c2c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Диф. зачет\nАудитория: 3 корпус - 212 
-DTEND:20261225T102000Z
-LOCATION:3 корпус - 212 
-DTSTART:20261225T085000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:f70a2c6d-0595-4786-9e29-f48f6609c9a8@f70a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Зачет\nАудитория: подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
-DTEND:20261224T084000Z
-LOCATION:подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
-DTSTART:20261224T071000Z
-SUMMARY:Иностранный язык
-UID:444fef88-2d3e-4ca5-a059-8bdfa24b313f@444f.org
+UID:6499b028-5299-4625-8e9f-647bb5747b40@6499.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Диф. зачет\nАудитория: 9 корпус - 3.13 
@@ -55,7 +31,39 @@ DTEND:20261209T102000Z
 LOCATION:9 корпус - 3.13 
 DTSTART:20261209T085000Z
 SUMMARY:Маркетинг
-UID:b61e328b-e077-4b2b-bf1c-4fc275a68ee9@b61e.org
+UID:1ab379cd-ac04-4a1e-a695-ba903d454508@1ab3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Зачет\nАудитория: подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
+DTEND:20261224T084000Z
+LOCATION:подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
+DTSTART:20261224T071000Z
+SUMMARY:Иностранный язык
+UID:2cee4d22-6d5b-4c5f-b339-1dfeb124e90f@2cee.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Диф. зачет\nАудитория: 9 корпус - 3.05 
+DTEND:20261229T102000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20261229T085000Z
+SUMMARY:Финансы
+UID:b613d980-0ed5-41d9-808d-f702e3589a05@b613.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Диф. зачет\nАудитория: 3 корпус - 212 
+DTEND:20261225T102000Z
+LOCATION:3 корпус - 212 
+DTSTART:20261225T085000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:9b599b57-53cb-4bd1-848a-b6123ac1d077@9b59.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Диф. зачет\nАудитория: 9 корпус - 3.12 
+DTEND:20261124T070000Z
+LOCATION:9 корпус - 3.12 
+DTSTART:20261124T053000Z
+SUMMARY:Менеджмент
+UID:0eb858c7-09de-40c3-a183-23ecac6487ff@0eb8.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Диф. зачет\nАудитория: 9 корпус - 3.13 
@@ -63,14 +71,6 @@ DTEND:20261202T102000Z
 LOCATION:9 корпус - 3.13 
 DTSTART:20261202T085000Z
 SUMMARY:Теория статистики
-UID:075a6a0f-eb05-4f77-8030-a83ef891994e@075a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Диф. зачет\nАудитория: 6 корпус - 357 
-DTEND:20261118T141000Z
-LOCATION:6 корпус - 357 
-DTSTART:20261118T124000Z
-SUMMARY:Базы данных
-UID:6a6191fe-3f16-4e04-b552-c2094ed83c45@6a61.org
+UID:5a65eeef-e93f-4e0c-84bf-b6aa4c763e37@5a65.org
 END:VEVENT
 END:VCALENDAR
