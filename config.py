@@ -2,7 +2,7 @@ import pytz
 
 # Настройки расписания
 group_to_parse = "15.22д-э01/25б"
-weeks_to_parse = range(10, 21)
+weeks_to_parse = range(15, 30)
 
 # Сетевые настройки
 base_url = "https://rasp.rea.ru/Schedule/ScheduleCard"
