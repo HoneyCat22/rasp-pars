@@ -7,31 +7,7 @@ DTEND:20261221T084000Z
 LOCATION:9 корпус - 3.05 
 DTSTART:20261221T071000Z
 SUMMARY:Линейная алгебра
-UID:8e2b4617-4c74-4a9a-b9ff-5357fedb12ce@8e2b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 331 
-DTEND:20261211T084000Z
-LOCATION:3 корпус - 331 
-DTSTART:20261211T071000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:422c3844-970b-49b2-b838-f50609fa7c9f@422c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 635 
-DTEND:20261216T070000Z
-LOCATION:3 корпус - 635 
-DTSTART:20261216T053000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:ab53cf5e-4290-4ebd-9700-a8e08952c8c1@ab53.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.05 
-DTEND:20261214T084000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20261214T071000Z
-SUMMARY:Линейная алгебра
-UID:0764c3b2-92f5-4817-86d1-45aa6f97451d@0764.org
+UID:1631a6c1-4eaf-436f-a1aa-78662b59d29e@1631.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.12 
@@ -39,31 +15,15 @@ DTEND:20261208T123000Z
 LOCATION:9 корпус - 3.12 
 DTSTART:20261208T110000Z
 SUMMARY:Линейная алгебра
-UID:94c79ba7-030d-4dc3-9a1b-d9c51f1ce46b@94c7.org
+UID:0fa30bc8-048d-4f3b-8328-5ad6f4fed256@0fa3.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 227 
-DTEND:20261210T123000Z
-LOCATION:3 корпус - 227 
-DTSTART:20261210T110000Z
-SUMMARY:Экономика зарубежных стран
-UID:3800e553-cbe3-40b4-b195-3ce3c118409f@3800.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 635 
-DTEND:20261223T070000Z
-LOCATION:3 корпус - 635 
-DTSTART:20261223T053000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:add14c46-af97-4ca0-86b0-bb09036e2568@add1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 635 
-DTEND:20261209T070000Z
-LOCATION:3 корпус - 635 
-DTSTART:20261209T053000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:c21b5c53-6790-47b2-8704-72ed9052ac22@c21b.org
+DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.05 
+DTEND:20261214T084000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20261214T071000Z
+SUMMARY:Линейная алгебра
+UID:0165694c-ba06-4942-8dc0-1e34b355c6bd@0165.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.13 
@@ -71,7 +31,15 @@ DTEND:20261212T084000Z
 LOCATION:9 корпус - 3.13 
 DTSTART:20261212T071000Z
 SUMMARY:Экономика зарубежных стран
-UID:7baed613-a794-41e6-ad90-20f8d8001442@7bae.org
+UID:c9ca61ed-73fa-4c89-ba2b-71857e76f956@c9ca.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 635 
+DTEND:20261223T070000Z
+LOCATION:3 корпус - 635 
+DTSTART:20261223T053000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:d23463e0-233d-4fa7-9c17-2fb57890dea4@d234.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.05 
@@ -79,6 +47,38 @@ DTEND:20261228T084000Z
 LOCATION:9 корпус - 3.05 
 DTSTART:20261228T071000Z
 SUMMARY:Линейная алгебра
-UID:63ddf811-1ffc-41a2-867e-a3de2488738d@63dd.org
+UID:fd9ddfdb-b567-4786-9e86-da0aa44e1389@fd9d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 227 
+DTEND:20261210T123000Z
+LOCATION:3 корпус - 227 
+DTSTART:20261210T110000Z
+SUMMARY:Экономика зарубежных стран
+UID:f09e0f59-e6a2-4d3f-b63b-256d15fe3272@f09e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 331 
+DTEND:20261211T084000Z
+LOCATION:3 корпус - 331 
+DTSTART:20261211T071000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:eb684e8a-84b3-4036-b82b-91d9e2504411@eb68.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 635 
+DTEND:20261209T070000Z
+LOCATION:3 корпус - 635 
+DTSTART:20261209T053000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:d5553747-8869-4b93-8b0c-ddb704b1dade@d555.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 635 
+DTEND:20261216T070000Z
+LOCATION:3 корпус - 635 
+DTSTART:20261216T053000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:b468083d-2b1c-4082-af0e-9f83a2a4154a@b468.org
 END:VEVENT
 END:VCALENDAR
