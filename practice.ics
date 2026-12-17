@@ -2,124 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.13 
-DTEND:20261229T123000Z
-LOCATION:9 корпус - 3.13 
-DTSTART:20261229T110000Z
-SUMMARY:Линейная алгебра
-UID:c2892e01-f095-43f4-82be-dab9506af659@c289.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
-DTEND:20261215T141000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20261215T124000Z
-SUMMARY:Линейная алгебра
-UID:3cf4d9d3-ceab-4688-99eb-c62eebc07f2d@3cf4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - с/з №9.1 
-DTEND:20261221T070000Z
-LOCATION:9 корпус - с/з №9.1 
-DTSTART:20261221T053000Z
-SUMMARY:Элективные дисциплины по физической культуре и спорту
-UID:4d9185ff-2d03-4cf3-8ebc-8e52f655a578@4d91.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 2 корпус - с/з №1 
-DTEND:20261218T123000Z
-LOCATION:2 корпус - с/з №1 
-DTSTART:20261218T110000Z
-SUMMARY:Элективные дисциплины по физической культуре и спорту
-UID:bbfa2313-16d5-4125-805f-cb2eb2c0896c@bbfa.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 229 
-DTEND:20261222T084000Z
-LOCATION:3 корпус - 229 
-DTSTART:20261222T071000Z
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 625 
+DTEND:20261215T084000Z
+LOCATION:3 корпус - 625 
+DTSTART:20261215T071000Z
 SUMMARY:Экономика организации
-UID:dadee4f6-2d62-4d18-825f-17d48c7395d8@dade.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 635 
-DTEND:20261223T084000Z
-LOCATION:3 корпус - 635 
-DTSTART:20261223T071000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:1d9311a1-8878-416f-b7d2-7b9b914d6583@1d93.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 6 корпус - 357 
-DTEND:20261210T102000Z
-LOCATION:6 корпус - 357 
-DTSTART:20261210T085000Z
-SUMMARY:Финансы
-UID:a7c1f5fc-1b2c-4387-8b60-a51be572ea17@a7c1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.13 
-DTEND:20261229T141000Z
-LOCATION:9 корпус - 3.13 
-DTSTART:20261229T124000Z
-SUMMARY:Линейная алгебра
-UID:a5c46e76-3054-41a0-948f-4b2762843a46@a5c4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
-DTEND:20261208T141000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20261208T124000Z
-SUMMARY:Линейная алгебра
-UID:498e778c-1b58-4b5b-b4a0-9239dde9c5f0@498e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 519 
-DTEND:20261218T102000Z
-LOCATION:3 корпус - 519 
-DTSTART:20261218T085000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:d4b4271f-5fdd-4034-b1fb-9985c8812a33@d4b4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.13 
-DTEND:20261214T102000Z
-LOCATION:9 корпус - 3.13 
-DTSTART:20261214T085000Z
-SUMMARY:Линейная алгебра
-UID:1f3ea604-bef5-42b1-9cfb-33411827a5d7@1f3e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
-DTEND:20261228T070000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20261228T053000Z
-SUMMARY:Линейная алгебра
-UID:7631c026-b635-41b4-8c36-ca667a70e4e9@7631.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 519 
-DTEND:20261211T102000Z
-LOCATION:3 корпус - 519 
-DTSTART:20261211T085000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:1917a47e-6d44-4593-bb75-e49df9a6e5d5@1917.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 6 корпус - 357 
-DTEND:20261208T084000Z
-LOCATION:6 корпус - 357 
-DTSTART:20261208T071000Z
-SUMMARY:Экономика организации
-UID:858d43a5-3cbf-4517-b58d-17a48248aee5@858d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
-DTEND:20261222T102000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20261222T085000Z
-SUMMARY:Региональная экономика
-UID:c98a9b69-5356-4b47-89c2-4e053fbb0c80@c98a.org
+UID:511c74ca-5fd1-4e00-a2ec-01042dded017@511c.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Практическое занятие\nАудитория: 4 корпус - с/з №4 
@@ -127,39 +15,7 @@ DTEND:20261217T070000Z
 LOCATION:4 корпус - с/з №4 
 DTSTART:20261217T053000Z
 SUMMARY:Элективные дисциплины по физической культуре и спорту
-UID:3f155983-5c7d-4a20-abf6-def5180776bf@3f15.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - с/з №9.1 
-DTEND:20261228T102000Z
-LOCATION:9 корпус - с/з №9.1 
-DTSTART:20261228T085000Z
-SUMMARY:Элективные дисциплины по физической культуре и спорту
-UID:f65dd216-7b03-4408-9899-4cfdf353c836@f65d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
-DTEND:20261222T123000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20261222T110000Z
-SUMMARY:Линейная алгебра
-UID:d0876e46-a7c4-42ab-9f9c-9f286ccd9d66@d087.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - с/з №9.1 
-DTEND:20261214T070000Z
-LOCATION:9 корпус - с/з №9.1 
-DTSTART:20261214T053000Z
-SUMMARY:Элективные дисциплины по физической культуре и спорту
-UID:0ba322df-d14e-4a45-b7ed-b492b78e25ed@0ba3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 333 
-DTEND:20261218T084000Z
-LOCATION:3 корпус - 333 
-DTSTART:20261218T071000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:0fc61e52-3aab-4364-9089-8489b18d2b01@0fc6.org
+UID:50ede545-3e39-4d70-a645-ca9d5410d6d8@50ed.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 635 
@@ -167,63 +23,55 @@ DTEND:20261209T084000Z
 LOCATION:3 корпус - 635 
 DTSTART:20261209T071000Z
 SUMMARY:Теория вероятностей и математическая статистика
-UID:3029adb0-f630-4cda-8e18-5987e79244df@3029.org
+UID:7f1aaca6-1e36-45ff-9865-5e5b51b17cc5@7f1a.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.13 
-DTEND:20261212T102000Z
+DTEND:20261229T141000Z
 LOCATION:9 корпус - 3.13 
-DTSTART:20261212T085000Z
-SUMMARY:Экономика зарубежных стран
-UID:36cc011c-cb9e-4713-b1ab-aeeb752f4fdf@36cc.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
-DTEND:20261210T084000Z
-LOCATION:подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
-DTSTART:20261210T071000Z
-SUMMARY:Иностранный язык
-UID:5f90bb2f-a18f-4053-b3f0-2f1c921788b4@5f90.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 6 корпус - 357 
-DTEND:20261219T084000Z
-LOCATION:6 корпус - 357 
-DTSTART:20261219T071000Z
-SUMMARY:Экономика зарубежных стран
-UID:7439d6c9-3f1e-41ac-97da-5953fdd8af83@7439.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 6 корпус - 357 
-DTEND:20261221T102000Z
-LOCATION:6 корпус - 357 
-DTSTART:20261221T085000Z
+DTSTART:20261229T124000Z
 SUMMARY:Линейная алгебра
-UID:86f6dade-b905-4f96-b111-29d962ef95bb@86f6.org
+UID:1e9d46e7-2f7b-47fd-b133-02df6738e287@1e9d.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 4 корпус - с/з №4 
-DTEND:20261224T070000Z
-LOCATION:4 корпус - с/з №4 
-DTSTART:20261224T053000Z
-SUMMARY:Элективные дисциплины по физической культуре и спорту
-UID:2e452cbd-33bc-4c4d-ad72-3a3d92830c57@2e45.org
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 519 
+DTEND:20261211T102000Z
+LOCATION:3 корпус - 519 
+DTSTART:20261211T085000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:2b39225d-3350-4dc3-ae62-086aca6b4c8e@2b39.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
-DTEND:20261217T084000Z
-LOCATION:подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
-DTSTART:20261217T071000Z
-SUMMARY:Иностранный язык
-UID:c7987d67-f165-460b-9105-6dbcaa0149d5@c798.org
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.13 
+DTEND:20261229T123000Z
+LOCATION:9 корпус - 3.13 
+DTSTART:20261229T110000Z
+SUMMARY:Линейная алгебра
+UID:19e46a46-2156-4cb1-908a-25204c16a709@19e4.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 625 
-DTEND:20261215T084000Z
-LOCATION:3 корпус - 625 
-DTSTART:20261215T071000Z
-SUMMARY:Экономика организации
-UID:fa7491df-31a4-4567-b822-e51e8e75ddbb@fa74.org
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 6 корпус - 357 
+DTEND:20261210T102000Z
+LOCATION:6 корпус - 357 
+DTSTART:20261210T085000Z
+SUMMARY:Финансы
+UID:3d015f79-e4de-4f31-bc71-b38c7d946e07@3d01.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
+DTEND:20261228T070000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20261228T053000Z
+SUMMARY:Линейная алгебра
+UID:9bd82a41-bbf2-42f3-a893-8f6987207515@9bd8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.13 
+DTEND:20261214T102000Z
+LOCATION:9 корпус - 3.13 
+DTSTART:20261214T085000Z
+SUMMARY:Линейная алгебра
+UID:f44367c7-76c2-4a04-814c-24144acc9642@f443.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Практическое занятие\nАудитория: 6 корпус - 357 
@@ -231,23 +79,23 @@ DTEND:20261217T102000Z
 LOCATION:6 корпус - 357 
 DTSTART:20261217T085000Z
 SUMMARY:Финансы
-UID:422f4c48-e44d-47d3-8567-f5663345d6a6@422f.org
+UID:daf6466a-e3f1-4ebe-8fea-be04bf9b53e2@daf6.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 6 корпус - 357 
-DTEND:20261224T102000Z
-LOCATION:6 корпус - 357 
-DTSTART:20261224T085000Z
-SUMMARY:Финансы
-UID:83876684-a746-4e88-ac70-724c258aa622@8387.org
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 4 корпус - с/з №4 
+DTEND:20261224T070000Z
+LOCATION:4 корпус - с/з №4 
+DTSTART:20261224T053000Z
+SUMMARY:Элективные дисциплины по физической культуре и спорту
+UID:de03f7d1-dcfb-48a5-9680-4fe98e7ad5bd@de03.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
-DTEND:20261215T123000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20261215T110000Z
-SUMMARY:Линейная алгебра
-UID:b01c946b-08a2-40c5-800b-ed460a095da5@b01c.org
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 2 корпус - с/з №1 
+DTEND:20261218T123000Z
+LOCATION:2 корпус - с/з №1 
+DTSTART:20261218T110000Z
+SUMMARY:Элективные дисциплины по физической культуре и спорту
+UID:f8fb6d49-3c61-45aa-81b1-60c49f278940@f8fb.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
@@ -255,31 +103,55 @@ DTEND:20261208T102000Z
 LOCATION:9 корпус - 3.05 
 DTSTART:20261208T085000Z
 SUMMARY:Региональная экономика
-UID:3cb65586-0c7c-4cab-b794-6adcdcbc8a67@3cb6.org
+UID:3a294aae-3d50-4f7f-bfcf-6e7648f8b2e4@3a29.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
-DTEND:20261215T102000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20261215T085000Z
-SUMMARY:Региональная экономика
-UID:159faac7-2586-493b-8183-924a5a3edc64@159f.org
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 6 корпус - 357 
+DTEND:20261219T084000Z
+LOCATION:6 корпус - 357 
+DTSTART:20261219T071000Z
+SUMMARY:Экономика зарубежных стран
+UID:9db4ecf2-9213-41ae-87ec-9820d61a14b6@9db4.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 2 корпус - с/з №1 
-DTEND:20261211T123000Z
-LOCATION:2 корпус - с/з №1 
-DTSTART:20261211T110000Z
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - с/з №9.1 
+DTEND:20261221T070000Z
+LOCATION:9 корпус - с/з №9.1 
+DTSTART:20261221T053000Z
 SUMMARY:Элективные дисциплины по физической культуре и спорту
-UID:ed6ecd5a-bd0e-4673-9751-0b2afc904042@ed6e.org
+UID:d6091ff2-5338-464e-aca0-d83e5324b6f2@d609.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
-DTEND:20261222T141000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20261222T124000Z
-SUMMARY:Линейная алгебра
-UID:3380c636-faaf-4a71-8823-d2f741537213@3380.org
+DESCRIPTION:Тип: Практическое занятие\nАудитория: подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
+DTEND:20261217T084000Z
+LOCATION:подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
+DTSTART:20261217T071000Z
+SUMMARY:Иностранный язык
+UID:b1398364-7745-4e02-83da-547a45d37415@b139.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
+DTEND:20261210T084000Z
+LOCATION:подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
+DTSTART:20261210T071000Z
+SUMMARY:Иностранный язык
+UID:027f9e18-ecd9-4899-8f50-5480b20694cf@027f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.13 
+DTEND:20261212T102000Z
+LOCATION:9 корпус - 3.13 
+DTSTART:20261212T085000Z
+SUMMARY:Экономика зарубежных стран
+UID:83fa7e33-b444-4d3f-84fc-e05871c255f4@83fa.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 229 
+DTEND:20261222T084000Z
+LOCATION:3 корпус - 229 
+DTSTART:20261222T071000Z
+SUMMARY:Экономика организации
+UID:af10b9eb-f8d7-4e69-b20d-2a33eb6a8131@af10.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 635 
@@ -287,7 +159,135 @@ DTEND:20261216T084000Z
 LOCATION:3 корпус - 635 
 DTSTART:20261216T071000Z
 SUMMARY:Теория вероятностей и математическая статистика
-UID:53a4855d-e920-41dd-a118-a5ca04166b76@53a4.org
+UID:aef9ff54-948b-4654-a30e-df9b4b2632ba@aef9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 635 
+DTEND:20261223T084000Z
+LOCATION:3 корпус - 635 
+DTSTART:20261223T071000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:b4ec340f-8cfe-4226-acf8-6715d71d9d0a@b4ec.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 519 
+DTEND:20261218T102000Z
+LOCATION:3 корпус - 519 
+DTSTART:20261218T085000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:2ad64dd7-96e1-4f86-80cc-95b22fa6c265@2ad6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
+DTEND:20261222T102000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20261222T085000Z
+SUMMARY:Региональная экономика
+UID:ed78a037-7b12-4d36-8dfa-cd21fc35c41a@ed78.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - с/з №9.1 
+DTEND:20261228T102000Z
+LOCATION:9 корпус - с/з №9.1 
+DTSTART:20261228T085000Z
+SUMMARY:Элективные дисциплины по физической культуре и спорту
+UID:62a4454d-a5de-471a-b165-97833e875de5@62a4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
+DTEND:20261215T102000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20261215T085000Z
+SUMMARY:Региональная экономика
+UID:e791168d-785d-4542-bfe0-82cbd40d33c9@e791.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 2 корпус - с/з №1 
+DTEND:20261211T123000Z
+LOCATION:2 корпус - с/з №1 
+DTSTART:20261211T110000Z
+SUMMARY:Элективные дисциплины по физической культуре и спорту
+UID:ce19cb4b-883e-450c-bca7-5c2cb6db691a@ce19.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
+DTEND:20261222T141000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20261222T124000Z
+SUMMARY:Линейная алгебра
+UID:bf130b65-c613-46eb-9546-c5da24a83ea0@bf13.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 6 корпус - 357 
+DTEND:20261224T102000Z
+LOCATION:6 корпус - 357 
+DTSTART:20261224T085000Z
+SUMMARY:Финансы
+UID:648aa2fc-31ae-4cef-bde7-716ab1778765@648a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 6 корпус - 357 
+DTEND:20261221T102000Z
+LOCATION:6 корпус - 357 
+DTSTART:20261221T085000Z
+SUMMARY:Линейная алгебра
+UID:417d3ade-1882-4823-820b-99d2b96b3f99@417d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
+DTEND:20261222T123000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20261222T110000Z
+SUMMARY:Линейная алгебра
+UID:0a5b4556-c93f-4f09-87b1-6ae839fbf32c@0a5b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 6 корпус - 357 
+DTEND:20261208T084000Z
+LOCATION:6 корпус - 357 
+DTSTART:20261208T071000Z
+SUMMARY:Экономика организации
+UID:f246150c-4985-4372-a988-e2fbc9078b39@f246.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
+DTEND:20261215T141000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20261215T124000Z
+SUMMARY:Линейная алгебра
+UID:fce898fd-c2dd-4a10-9d1d-a1024e99bd35@fce8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 333 
+DTEND:20261218T084000Z
+LOCATION:3 корпус - 333 
+DTSTART:20261218T071000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:5e8e3c29-bcd1-4cf4-a385-8d54f3858f93@5e8e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - с/з №9.1 
+DTEND:20261214T070000Z
+LOCATION:9 корпус - с/з №9.1 
+DTSTART:20261214T053000Z
+SUMMARY:Элективные дисциплины по физической культуре и спорту
+UID:3d264fa3-a083-48d7-b903-5c7b7bb832b4@3d26.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
+DTEND:20261215T123000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20261215T110000Z
+SUMMARY:Линейная алгебра
+UID:05d6791c-8a83-492a-9525-2094cca2559f@05d6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Практическое занятие\nАудитория: 9 корпус - 3.05 
+DTEND:20261208T141000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20261208T124000Z
+SUMMARY:Линейная алгебра
+UID:2697c805-7c5a-48e8-aa97-db8e93ef3a6a@2697.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Практическое занятие\nАудитория: 3 корпус - 551 
@@ -295,6 +295,6 @@ DTEND:20261210T141000Z
 LOCATION:3 корпус - 551 
 DTSTART:20261210T124000Z
 SUMMARY:Экономика зарубежных стран
-UID:d1a43ffc-16ab-416f-89a2-e4b429e14ea6@d1a4.org
+UID:d468c101-eb81-4221-9a7b-d39bed3b4923@d468.org
 END:VEVENT
 END:VCALENDAR
