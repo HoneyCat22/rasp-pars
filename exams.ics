@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Тип: Зачет\nАудитория: подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
-DTEND:20261224T084000Z
-LOCATION:подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
-DTSTART:20261224T071000Z
-SUMMARY:Иностранный язык
-UID:1290ade2-569d-41b4-8b84-a8df56ecefe9@1290.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Консультации\nАудитория: 9 корпус - 3.05 
-DTEND:20270121T123000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20270121T110000Z
-SUMMARY:Линейная алгебра
-UID:d2666dad-cdbc-4932-b7bc-61c67b5b5b9f@d266.org
+DESCRIPTION:Тип: Консультации\nАудитория: 8 корпус - 406 
+DTEND:20270114T102000Z
+LOCATION:8 корпус - 406 
+DTSTART:20270114T085000Z
+SUMMARY:Экономика организации
+UID:c0e137b4-2b0c-499f-9f52-1001bd04d540@c0e1.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Экзамен\nАудитория: 8 корпус - 309 
@@ -23,47 +15,7 @@ DTEND:20270113T123000Z
 LOCATION:8 корпус - 309 
 DTSTART:20270113T110000Z
 SUMMARY:Региональная экономика
-UID:67cec27b-7ecd-4fea-b5d6-8da2fb35cbb0@67ce.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Зачет\nАудитория: 6 корпус - 357 
-DTEND:20261219T102000Z
-LOCATION:6 корпус - 357 
-DTSTART:20261219T085000Z
-SUMMARY:Экономика зарубежных стран
-UID:11057227-36e9-4988-bd68-07ac026c8080@1105.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Экзамен\nАудитория: 8 корпус - 406 
-DTEND:20270118T102000Z
-LOCATION:8 корпус - 406 
-DTSTART:20270118T085000Z
-SUMMARY:Экономика организации
-UID:9839ec58-ae44-4997-b40e-f8ac62c0168d@9839.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Экзамен\nАудитория: 9 корпус - 3.05 
-DTEND:20270123T102000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20270123T085000Z
-SUMMARY:Линейная алгебра
-UID:b94cefda-6520-41cb-835e-8ac2a9aaf6d1@b94c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Консультации\nАудитория: 8 корпус - 309 
-DTEND:20270111T102000Z
-LOCATION:8 корпус - 309 
-DTSTART:20270111T085000Z
-SUMMARY:Региональная экономика
-UID:ecfb2d88-27ff-4f7b-9a08-07bf50b4aabf@ecfb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Диф. зачет\nАудитория: 9 корпус - 3.13 
-DTEND:20261229T102000Z
-LOCATION:9 корпус - 3.13 
-DTSTART:20261229T085000Z
-SUMMARY:Финансы
-UID:f6eb4b60-757c-4869-b02b-fbcd2b9bef01@f6eb.org
+UID:3548698c-46ab-497f-96ee-1ac35f03b20e@3548.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Диф. зачет\nАудитория: 3 корпус - 212 
@@ -71,15 +23,15 @@ DTEND:20261225T102000Z
 LOCATION:3 корпус - 212 
 DTSTART:20261225T085000Z
 SUMMARY:Теория вероятностей и математическая статистика
-UID:8dfca87f-3aad-42bd-bf93-99d99068e7a0@8dfc.org
+UID:dcbc72d5-5868-4c51-8f8a-5bb6d72a7d37@dcbc.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Тип: Консультации\nАудитория: 8 корпус - 406 
-DTEND:20270114T102000Z
-LOCATION:8 корпус - 406 
-DTSTART:20270114T085000Z
-SUMMARY:Экономика организации
-UID:8fa11eea-ed67-416b-adeb-2bdc903a8e64@8fa1.org
+DESCRIPTION:Тип: Консультации\nАудитория: 8 корпус - 309 
+DTEND:20270111T102000Z
+LOCATION:8 корпус - 309 
+DTSTART:20270111T085000Z
+SUMMARY:Региональная экономика
+UID:0e2d0e7a-08ab-496a-9d41-6b62de5ebc8b@0e2d.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Диф. зачет\nАудитория: 9 корпус - 3.13 
@@ -87,6 +39,54 @@ DTEND:20261209T102000Z
 LOCATION:9 корпус - 3.13 
 DTSTART:20261209T085000Z
 SUMMARY:Маркетинг
-UID:c141395b-ef6d-4f15-9fe8-c75e4d0b5375@c141.org
+UID:165b0de3-3760-4fe8-a6cd-1653d0f10931@165b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Консультации\nАудитория: 9 корпус - 3.05 
+DTEND:20270121T123000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20270121T110000Z
+SUMMARY:Линейная алгебра
+UID:d03fdf98-72ab-47be-a9af-1154af457cb0@d03f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Зачет\nАудитория: 6 корпус - 357 
+DTEND:20261219T102000Z
+LOCATION:6 корпус - 357 
+DTSTART:20261219T085000Z
+SUMMARY:Экономика зарубежных стран
+UID:2e2c8fb4-f3e7-43bb-a528-ccce44fd33ba@2e2c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Зачет\nАудитория: подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
+DTEND:20261224T084000Z
+LOCATION:подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
+DTSTART:20261224T071000Z
+SUMMARY:Иностранный язык
+UID:075b9dce-54bb-4aab-9ee6-1ddd5a4fba28@075b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Экзамен\nАудитория: 9 корпус - 3.05 
+DTEND:20270123T102000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20270123T085000Z
+SUMMARY:Линейная алгебра
+UID:3acc96f7-409d-49dc-be4f-97885047222b@3acc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Диф. зачет\nАудитория: 9 корпус - 3.13 
+DTEND:20261229T102000Z
+LOCATION:9 корпус - 3.13 
+DTSTART:20261229T085000Z
+SUMMARY:Финансы
+UID:2caf70ef-bcfd-48f8-8231-53444fc46a81@2caf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Экзамен\nАудитория: 8 корпус - 406 
+DTEND:20270118T102000Z
+LOCATION:8 корпус - 406 
+DTSTART:20270118T085000Z
+SUMMARY:Экономика организации
+UID:e9a4144f-137b-4e1d-acc3-c94d08069545@e9a4.org
 END:VEVENT
 END:VCALENDAR
