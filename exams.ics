@@ -2,44 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Тип: Консультации\nАудитория: 8 корпус - 406 
-DTEND:20270114T102000Z
-LOCATION:8 корпус - 406 
-DTSTART:20270114T085000Z
-SUMMARY:Экономика организации
-UID:c0e137b4-2b0c-499f-9f52-1001bd04d540@c0e1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Экзамен\nАудитория: 8 корпус - 309 
-DTEND:20270113T123000Z
-LOCATION:8 корпус - 309 
-DTSTART:20270113T110000Z
-SUMMARY:Региональная экономика
-UID:3548698c-46ab-497f-96ee-1ac35f03b20e@3548.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Диф. зачет\nАудитория: 3 корпус - 212 
-DTEND:20261225T102000Z
-LOCATION:3 корпус - 212 
-DTSTART:20261225T085000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:dcbc72d5-5868-4c51-8f8a-5bb6d72a7d37@dcbc.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Консультации\nАудитория: 8 корпус - 309 
-DTEND:20270111T102000Z
-LOCATION:8 корпус - 309 
-DTSTART:20270111T085000Z
-SUMMARY:Региональная экономика
-UID:0e2d0e7a-08ab-496a-9d41-6b62de5ebc8b@0e2d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Диф. зачет\nАудитория: 9 корпус - 3.13 
-DTEND:20261209T102000Z
-LOCATION:9 корпус - 3.13 
-DTSTART:20261209T085000Z
-SUMMARY:Маркетинг
-UID:165b0de3-3760-4fe8-a6cd-1653d0f10931@165b.org
+DESCRIPTION:Тип: Зачет\nАудитория: подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
+DTEND:20261224T084000Z
+LOCATION:подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
+DTSTART:20261224T071000Z
+SUMMARY:Иностранный язык
+UID:9e900eec-352f-4fb0-94d3-e7d6028c1ce2@9e90.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Консультации\nАудитория: 9 корпус - 3.05 
@@ -47,31 +15,15 @@ DTEND:20270121T123000Z
 LOCATION:9 корпус - 3.05 
 DTSTART:20270121T110000Z
 SUMMARY:Линейная алгебра
-UID:d03fdf98-72ab-47be-a9af-1154af457cb0@d03f.org
+UID:ee0c4e0a-1790-4340-a17f-29732b84b700@ee0c.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Тип: Зачет\nАудитория: 6 корпус - 357 
-DTEND:20261219T102000Z
-LOCATION:6 корпус - 357 
-DTSTART:20261219T085000Z
-SUMMARY:Экономика зарубежных стран
-UID:2e2c8fb4-f3e7-43bb-a528-ccce44fd33ba@2e2c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Зачет\nАудитория: подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
-DTEND:20261224T084000Z
-LOCATION:подгруппа 2: 6 корпус - 247 / подгруппа 1: 6 корпус - 357
-DTSTART:20261224T071000Z
-SUMMARY:Иностранный язык
-UID:075b9dce-54bb-4aab-9ee6-1ddd5a4fba28@075b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Экзамен\nАудитория: 9 корпус - 3.05 
-DTEND:20270123T102000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20270123T085000Z
-SUMMARY:Линейная алгебра
-UID:3acc96f7-409d-49dc-be4f-97885047222b@3acc.org
+DESCRIPTION:Тип: Диф. зачет\nАудитория: 9 корпус - 3.13 
+DTEND:20261209T102000Z
+LOCATION:9 корпус - 3.13 
+DTSTART:20261209T085000Z
+SUMMARY:Маркетинг
+UID:236409ea-840a-44a6-98d2-e67547475bb5@2364.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Диф. зачет\nАудитория: 9 корпус - 3.13 
@@ -79,7 +31,39 @@ DTEND:20261229T102000Z
 LOCATION:9 корпус - 3.13 
 DTSTART:20261229T085000Z
 SUMMARY:Финансы
-UID:2caf70ef-bcfd-48f8-8231-53444fc46a81@2caf.org
+UID:7d46afdb-3dfc-46cc-988d-672ac4758392@7d46.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Экзамен\nАудитория: 8 корпус - 309 
+DTEND:20270113T123000Z
+LOCATION:8 корпус - 309 
+DTSTART:20270113T110000Z
+SUMMARY:Региональная экономика
+UID:feff085d-379b-4ad7-9400-e9ee82e15d4e@feff.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Консультации\nАудитория: 8 корпус - 309 
+DTEND:20270111T102000Z
+LOCATION:8 корпус - 309 
+DTSTART:20270111T085000Z
+SUMMARY:Региональная экономика
+UID:e1625a3e-deba-4fff-8baa-07a958480c32@e162.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Зачет\nАудитория: 6 корпус - 357 
+DTEND:20261219T102000Z
+LOCATION:6 корпус - 357 
+DTSTART:20261219T085000Z
+SUMMARY:Экономика зарубежных стран
+UID:9bb88302-d332-448e-b37f-0e54d91f3e31@9bb8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Диф. зачет\nАудитория: 3 корпус - 212 
+DTEND:20261225T102000Z
+LOCATION:3 корпус - 212 
+DTSTART:20261225T085000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:2fdfd429-f24c-46e4-adaf-31e9da8667cd@2fdf.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Экзамен\nАудитория: 8 корпус - 406 
@@ -87,6 +71,22 @@ DTEND:20270118T102000Z
 LOCATION:8 корпус - 406 
 DTSTART:20270118T085000Z
 SUMMARY:Экономика организации
-UID:e9a4144f-137b-4e1d-acc3-c94d08069545@e9a4.org
+UID:314a8789-79a7-4ddf-be3d-efe6122ae1f4@314a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Консультации\nАудитория: 8 корпус - 406 
+DTEND:20270114T102000Z
+LOCATION:8 корпус - 406 
+DTSTART:20270114T085000Z
+SUMMARY:Экономика организации
+UID:dcf3d176-1431-4092-82aa-ca23bcf94a88@dcf3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Экзамен\nАудитория: 9 корпус - 3.05 
+DTEND:20270123T102000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20270123T085000Z
+SUMMARY:Линейная алгебра
+UID:7d4c43bc-81ae-443b-8fab-e851c4d323ce@7d4c.org
 END:VEVENT
 END:VCALENDAR
