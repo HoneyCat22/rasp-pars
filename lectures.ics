@@ -2,36 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.13 
-DTEND:20261212T084000Z
-LOCATION:9 корпус - 3.13 
-DTSTART:20261212T071000Z
-SUMMARY:Экономика зарубежных стран
-UID:56f552c4-8dd5-41c0-81ea-6fb3dfe90f50@56f5.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.05 
 DTEND:20261228T084000Z
 LOCATION:9 корпус - 3.05 
 DTSTART:20261228T071000Z
 SUMMARY:Линейная алгебра
-UID:461b3547-7765-4e04-9a36-23b677a12432@461b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 331 
-DTEND:20261211T084000Z
-LOCATION:3 корпус - 331 
-DTSTART:20261211T071000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:97428b36-a519-4c61-89e1-4c0826b731d3@9742.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.05 
-DTEND:20261221T084000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20261221T071000Z
-SUMMARY:Линейная алгебра
-UID:854083dc-630a-4c53-93ef-6bb3b05d6f9f@8540.org
+UID:a2de6b6d-7671-46b1-8082-d550b90ce38c@a2de.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 227 
@@ -39,39 +15,15 @@ DTEND:20261210T123000Z
 LOCATION:3 корпус - 227 
 DTSTART:20261210T110000Z
 SUMMARY:Экономика зарубежных стран
-UID:51dc379f-9560-4ab5-99de-7cf23c126d22@51dc.org
+UID:a44caccf-9b18-4629-be72-007ea4636408@a44c.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.05 
-DTEND:20261214T084000Z
-LOCATION:9 корпус - 3.05 
-DTSTART:20261214T071000Z
-SUMMARY:Линейная алгебра
-UID:6453505f-944e-4c06-862e-917b2c42ea6b@6453.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 635 
-DTEND:20261223T070000Z
-LOCATION:3 корпус - 635 
-DTSTART:20261223T053000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:8fc60244-a649-4c2a-b884-84d60ce33dfe@8fc6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 635 
-DTEND:20261209T070000Z
-LOCATION:3 корпус - 635 
-DTSTART:20261209T053000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:c47e3726-7e79-4f1f-b7c8-2858c36e8441@c47e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 635 
-DTEND:20261216T070000Z
-LOCATION:3 корпус - 635 
-DTSTART:20261216T053000Z
-SUMMARY:Теория вероятностей и математическая статистика
-UID:73f5cf95-591a-4a41-ba25-c376bdae3734@73f5.org
+DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.13 
+DTEND:20261212T084000Z
+LOCATION:9 корпус - 3.13 
+DTSTART:20261212T071000Z
+SUMMARY:Экономика зарубежных стран
+UID:ea0e15db-1df6-4d74-a4cd-8895495941a6@ea0e.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.12 
@@ -79,6 +31,54 @@ DTEND:20261208T123000Z
 LOCATION:9 корпус - 3.12 
 DTSTART:20261208T110000Z
 SUMMARY:Линейная алгебра
-UID:5180b947-de9e-4d44-90e7-39f907197841@5180.org
+UID:83418263-1e5f-4415-bdc4-0b4e0daf857e@8341.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 635 
+DTEND:20261216T070000Z
+LOCATION:3 корпус - 635 
+DTSTART:20261216T053000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:727a166d-733c-4919-a5f9-9c6d8a8c0f06@727a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 635 
+DTEND:20261223T070000Z
+LOCATION:3 корпус - 635 
+DTSTART:20261223T053000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:f6b76621-2aba-49b1-9ac0-d93f8f2fd204@f6b7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 331 
+DTEND:20261211T084000Z
+LOCATION:3 корпус - 331 
+DTSTART:20261211T071000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:3c01a61b-a843-4a76-badf-6e2b2dbea91a@3c01.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.05 
+DTEND:20261221T084000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20261221T071000Z
+SUMMARY:Линейная алгебра
+UID:41f0b9fd-2171-463a-b156-e01b58910a38@41f0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Лекция\nАудитория: 9 корпус - 3.05 
+DTEND:20261214T084000Z
+LOCATION:9 корпус - 3.05 
+DTSTART:20261214T071000Z
+SUMMARY:Линейная алгебра
+UID:5acda8b3-f6f6-4a3d-b206-28126f6625cf@5acd.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Тип: Лекция\nАудитория: 3 корпус - 635 
+DTEND:20261209T070000Z
+LOCATION:3 корпус - 635 
+DTSTART:20261209T053000Z
+SUMMARY:Теория вероятностей и математическая статистика
+UID:dbfdae5c-492c-4dd3-aa81-4bea1c675b3e@dbfd.org
 END:VEVENT
 END:VCALENDAR
